@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://bn0ty61jagu20"]
+
+[ext_resource type="Script" uid="uid://wwgrdc1lxjim" path="res://item/item.gd" id="1_cda3a"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k80gm"]
+albedo_color = Color(1, 0, 0.6666665, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2mloo"]
+material = SubResource("StandardMaterial3D_k80gm")
+
+[resource]
+script = ExtResource("1_cda3a")
+name = "Mysterious Cube"
+mesh = SubResource("BoxMesh_2mloo")
+description = "A mysterious cube. Touching it yields no mysterious effects."
+metadata/_custom_type_script = "uid://wwgrdc1lxjim"
